@@ -1,7 +1,7 @@
 portfolio_id,title,collage,essay,video
 p01,Who Should Pay for Pollution? Corporate Responsibility and Climate Justice in Hong Kong,261ddce48df886769b2545f3ed183fb829ae61bcff2493ceaf667ca898790441,30651b66dc461d170329e5a6b833daa29ea723c90bc548075199cbd734a0d017,https://www.youtube.com/embed/uoJAMgDznZg
-p02,Cooling for Climate Justice,,fcc9e5f6627749e8a9196ee6b42e2e6c7d3d417af084c671503c93b4b5f23f65,
-p03,Final Essay,,b2807eb7e30b86541dac49b7c9ecbf460ac5337c83d5ac83a9915112845f66d5,
+p02,Cooling for Climate Justice,https://drive.google.com/file/d/1Hcl4P6Dvh0yhixcf8-2ykgSmO2kjXZDY/preview,fcc9e5f6627749e8a9196ee6b42e2e6c7d3d417af084c671503c93b4b5f23f65,
+p03,Final Essay,https://drive.google.com/file/d/1HeAbwJ5fJTEt9h_BPGjO_t5Y8mJt3VdB/preview,b2807eb7e30b86541dac49b7c9ecbf460ac5337c83d5ac83a9915112845f66d5,https://www.youtube.com/embed/mArtx3dNUno
 p04,Your Feed Fills Landfills,8df33b47f56a9d7e9a812fa8e4158476905965e9f062b110708fdb4d3419894b,d93cf382c0683f6757546c780dd35a4a136a31fd1df4dd72362b52ff709ecd54,https://www.youtube.com/embed/u4vodDoGT8Q
 p05,When Colors Disappear: Saving Hong Kong’s Coral Reefs,8429fe12728633946038b9c2f11bfaa741831d27187da7cc4d8994c1d152eeb0,b901382be7703ff85e3e5f3bd79733dfb93ebd5c1678e7bfe61223ac1993a85c,https://www.youtube.com/embed/Heg52Tce_D4
 p06,Cooling Hong Kong in a Warming World,8db835165f757e707e3830f6204d5a830cdf5e2d66d4d4214517e9237964de2a,7ca0799c92138ea73ec0174d22c3d961157fe7ef35c68d7c11d19bbbfea9c4bd,https://www.youtube.com/embed/Y0tGud1BegA
@@ -9,7 +9,21 @@ p07,The Power of Small Swaps,3e8b4133c5f0e628dcde24b5a0d5a4274d9aa9ab0dffb06cb03
 p08,Causes of the Urban Heat Island Effect,30694a7db44b308a79ac79c42c9bd826d69919f1392bca9f5d0ea3cc86545f5f,f7a4af71439113fcb72fdc27685537a4d87deae7b27fc401ec1dbe4c76c5c21d,https://www.youtube.com/embed/OI1rHeeNzXA
 p09,The Water War: Man vs AI?,64f8779af1848fd772761c4c40b157ad240d60d2762931b4e706a7db1368bc0e,fc708a0824f061f6b9a46b8759e8640969b01c5f2dfefbd58df7acf461cde461,https://www.youtube.com/embed/ru2QoIAUiQw
 p10,The Right to Have a Home,d1ee21c3d6b28370c055942417dc2ed92ba6e3bf3fd8a641dee6df8a121c11f4,3c9560b1e2de89e6f325e3b94f71f03a98f712234c75ae6f273fadc8dc82fd05,https://www.youtube.com/embed/XsmcLkilfoY
-p11,Ban Bottom Trawling,1499a2aa8c1dc480616e16bfebf224ae905287bf8a81c26d26f974e2a1bf7393,,https://www.youtube.com/embed/1E_xYfKaToM
+p100,Who is Trampled by the Footsteps of AI Development?,https://i.imgur.com/rLSkVhp.jpeg,249f2c0cb8218d0795d2105c0e7a06a9ab77d8957d5d89af43a09420036bbcf5,https://www.youtube.com/embed/qtZmOcwfoQI
+p101,Cotton and Capital Contributing to a Concerning Climate Change,https://www.canva.com/design/DAHcS7wigS4/bONgFwR4QXxrTkj0faLj4A/view?embed,8387729f0e8469934b2babecb18780c00a7888863e02fd961b9fc110ba762db4,https://www.youtube.com/embed/Ciz2KZVkifI
+p102,"Less Buying, Less Wasting",https://i.ibb.co/dwW7ZV1y/Brown-Green-Bold-Food-Waste-Poster.png,,https://www.youtube.com/embed/weUHa5pPH7w
+p103,Our Plastic Ocean: Could Smart Waste Sorting Machine Solve Plastic Pollution?,,c49c829a3be89fbed130f6ae9fe5e8849ffd63d901e648cbff889b7cfcd4be67,https://www.youtube.com/embed/ZPuzbwiN9LI
+p104,Style Shouldn’t Cost the Earth,https://www.canva.com/design/DAHa-1tRznQ/KFtPlf428RgsYxzPfM_G7Q/view?embed,5f5c8e3a2ff2e6b94d1e634e71a1250899bf78da26b72a44bc58daaa4274c6a2,https://www.youtube.com/embed/5Ar17UMDrC8
+p105,Portfolio P105,92e9dd66909f056148a76e30ed4250141b365ca360767000068689174d811bda,703002a66fab30d62a0bb783ff869b6fcd35160e0c1f9be7864f03a039217ed2,https://www.youtube.com/embed/OJpfUkzP0_s
+p106,"Oceans, Decolonizing Science",,e66344af1f78fd4111daf072a634128cd458cd6a6db384b06e26235b9e3cd3ee,
+p107,Who Pays for the Temperature Divide?,86dc1550f5244d5fc409b0883f45658dea01eeb18eb0ff1b7befdf6dd5bd25fe,17eb2f666c2629cc5cf8f3c3bf350fa046a6c323033321bd6df39e36e0242810,
+p108,Beyond Human-centered Design: Rebuilding Our Relationship with Nature,f7f6d1c1d9a5991e1e380819cca3b6ec4b275f8b7596efac6539355fb8f26f45,788a8f8bc62853ebd57d04bb06a4307f44338810a71fdf628ab01fe4ac26ca01,https://www.youtube.com/embed/rTuLfBUWd3c
+p109,Do Not Make Your Fashion Choice Take Away the Ocean’s Breath,https://www.canva.com/design/DAHaC2nGRbk/io-VqWgggN8NkpqsWSvTyQ/view?embed,b7aef10996bf55df1ca35d6a02c3c63e73d2a766b590d31adcb08a5e1d0dccad,https://www.youtube.com/embed/AIBBcnHJF7g
+p11,Ban Bottom Trawling,1499a2aa8c1dc480616e16bfebf224ae905287bf8a81c26d26f974e2a1bf7393,176a6652955f1216ce5bcb75fd12fc1b8385a78924d61f0821bc260a4aa33a7c,https://www.youtube.com/embed/1E_xYfKaToM
+p110,Hong Kong’s Clothes Are Filling Landfills,72dcab8b3f7b06c2f207b9a047ef4413af82f42472212f801a67a13e0343f5d9,db6ef40413d6888b32c4efb17beccef14eb0faa367d7c139dc4b3a377517fe65,https://www.youtube.com/embed/QteDfGL-zhs
+p111,"Chilling the Room, Warming the Planet: Breaking the Vicious Warming Cycle",5a9a4233a60f21fecbd092ecdb0d8b972e3716b0c8c244d72db3ed49a039525b,1f8cdf9d71373313eab8ed487841329609a46f9752de7ad2b5c4205c3da5ed45,https://www.youtube.com/embed/icpo5uyDyww
+p112,Renewable Energy Is the Future,https://drive.google.com/file/d/1_xwRqZ7Jr4FFW7C8zdavEQDsdM68n44o/preview,1376a81056750c8566c4e8074c58abbadb8094144dcc0719d679c8709a6cf6cf,https://www.youtube.com/embed/5LPGT--Yhhc
+p113,The Heat Has to Go Somewhere,https://i.ibb.co/dw8Ph0ck/Poster-imgbb.jpg,2994d32f140cb5f6f0bff56c80ed1ec7f8ce72e851b664f6c76b549359a7fcca,https://www.youtube.com/embed/4RJLzM28MK4
 p12,Urbanization Is Invading Our Earth,7a1f25e8284d03a09796e3777f632e9b441802ddc1e2a7856db45e6bebdb3db1,591260b02d8a2f2129c25df67d5064c9aebc736b30b40e309c313266cf2130e9,
 p13,Reconnect with Your Closet,304f872b078f7a5d725e75c6db1811b060a767fb83cc98db647ffa320b1782b9,e0c74efb989c7ca693dc644b3c3d466b6881e02b70efe3c71c53ac4d59d0fc26,https://www.youtube.com/embed/LcaN251-Lbo
 p14,Let the City Sleep,59d7aaa43c1e107f1df2da9560eeb6add5322ad3b37204e56e89fafcf43aa5cf,,
@@ -21,13 +35,13 @@ p19,"Our Trends, Their Trash",ea8fed286a25cd82a571dda8375441dd73b8a0e2fabc17c7c9
 p20,One City. Two Climates.,149234a069b42bb8485957a6aa968a29fe788b2b3a6d2a5880c2387a39fdc88a,1d64e3c0414d4a4ade51090809007e6049619ad0af2795f62a535e66d0237d13,a84b3ba2456f74050f77b93d0d2d7e08f7c5e882e1fdbbd55bba4310c01a8931
 p21,Beyond Technology: The Role of Communication and Community Engagement in Climate Action,,c6ea921af263af373cdf16cc7027b907bfe68ea1c68d7d22264b2435557b3501,https://www.youtube.com/embed/9EEm9Zt4OeY
 p22,We Are Air-Conditioning Ourselves into a Hotter Future,93816e7c6ccddb6cb2705f7b4b5ddf4b7e86bb9e17ce5d399b1c17ce49558db1,bb632c38047f8b6c8eb9fd19f0e279d76e9405d9703e9e878f2ec859011903b5,https://www.youtube.com/embed/B6nFbgrsWuE
-p23,The Ocean’s Lament,6ca623bff9dd0698753be84792034be9bf96f9a606ef800bf7ccc8d2898d4a29,,
-p24,The Crossroad of Choices,a212976e20b24a5c4c150e8fe5cfd0197ab19d2fda9940c18be2b0d8260f1577,,https://www.youtube.com/embed/CAJa4q2lSzM
+p23,The Ocean’s Lament,6ca623bff9dd0698753be84792034be9bf96f9a606ef800bf7ccc8d2898d4a29,b66e7d2c67d17e4e0fec8dd0257f72281d4fd7ba063ec9fd08358749aadc3a9e,https://www.youtube.com/embed/GNfqFvBBUpE
+p24,The Crossroad of Choices,a212976e20b24a5c4c150e8fe5cfd0197ab19d2fda9940c18be2b0d8260f1577,6fac0643bafce9c708677069621e34994aeed2dfbed9a079f92bd082c3d561c9,https://www.youtube.com/embed/CAJa4q2lSzM
 p25,A Greener City,26cb9e53932e9cd9e6e074161141e9bd42e820fae88d319c85cce8b997243db1,0b41b75e5213ad919c5ebc4ae597f46d7bc0808fc7f47d94f7ca866868313607,https://www.youtube.com/embed/Cbwm0LP3FfQ
 p26,The Climate Is Changing. Why Aren’t We?,1505429b16170536b3b5a08d1a31217ba004e6b1a8060f1d36dd11385fa44f42,fd45eb919c31d6de7d768a938a4a301055935f3880610c5acb5cf2b9ebb5d14a,https://www.youtube.com/embed/6EXfxrIEwZw
 p27,"Every Second, a Garbage Truck of Clothes Is Burned",4007e2df6bb65c7fb3c6aa2566638fe49aaa08e70c9a8deffb5396b3d97a8405,20711c8cef6323ffdfb405297adf4835c6425f23f31723160affbaa11da4ee42,https://www.youtube.com/embed/m_k125ZdFdc
-p28,There Is No Planet B,974585cd8432a6159a65ca9049b8e8d25c7b5c1a8124d5cf0f6614465e2d6ae0,3f14bf7d528162a54af55e42aaf2832cc03bc5bc5eae19f75c5c774a3fcb4b21,
-p29,"Lower Carbon, More Natural Breeze",da43566eed34c41dfc3e74708c848dc823b2302c2d660490b815a14405a8d849,,https://www.youtube.com/embed/2tnuLlrL3xI
+p28,There Is No Planet B,974585cd8432a6159a65ca9049b8e8d25c7b5c1a8124d5cf0f6614465e2d6ae0,3f14bf7d528162a54af55e42aaf2832cc03bc5bc5eae19f75c5c774a3fcb4b21,https://www.youtube.com/embed/OWgpdpWgpoI
+p29,"Lower Carbon, More Natural Breeze",da43566eed34c41dfc3e74708c848dc823b2302c2d660490b815a14405a8d849,d4b6c6e0c854007efe355dad09938113cf956852b63e5cccfb876ca78d78cf53,https://www.youtube.com/embed/2tnuLlrL3xI
 p30,Who Pays for Hong Kong’s Climate Goals?,b4e29e170096ceace2f530e808e7912d79c42c00cb2cc28938e8e77329525b3b,a0ef9d467bd7ff12cb983bd4e812b14f777f158f50bfdfce010d9f955652f225,https://www.youtube.com/embed/R6j_PNGcJqM
 p31,From a Pop-Up to a Habit,bea62bb4a0469cd99eb34aae50b153e41895095b1d1643b7fc08ded97ae3051c,4637b86a273ccef8b813fe71124b58717c295a3635f84e052d3ee8b6e15dff29,https://www.youtube.com/embed/XB4zJpwSLh0
 p32,Can You Still See Nature?,7ab08e25a6aca7dc3990fa3d2ccf0dd94a2091c98d438efbca814c3b446c7765,d371eefbaffb99e8320f9b1cc1e8f69ae4706b4a34faa63ead799e37430d685a,https://www.youtube.com/embed/EiNMNckuGMU
@@ -37,11 +51,64 @@ p35,Protect Hong Kong’s Corals Before the Boat Leaves,ed47b6acc087f209aa7baabc
 p36,Powering the Skyline From Within: A Bio-Urban Blueprint for Hong Kong 2100,https://i.ibb.co/3yhxYbZc/CCGL9065-Visual-Creation.jpg,8bd2f05e5cc742920bbbb619b6d2cddf063a5fd316eb3580bc0c947472f6683c,https://www.youtube.com/embed/29i6eb6zsKE
 p37,No Border Can Contain the Smoke,0208d1d46bac0749b755b0426a447d535d8e4c06d45ee595833c7f5d3bb24e3a,807d85665869cfee0073167edff0e56e09a0ed350838fd1520129d565a1e1f56,https://www.youtube.com/embed/Q62EOhCCal4
 p38,Invisible Data but Physical Storage Cost,6dcbbeb55fcbc84de6070627c6a67344151659a74489012cf2bf23631add9b00,994a9e2afee4a647e953e4e77a2ee5fbdab7699200bc7b5d74d3daa45ddeec65,https://www.youtube.com/embed/iZWRGBguUN8
-p39,Don’t Just Warn — Act,7daa5cd89425ce3b86d016486f114406a93cadedf7b9facb8cdc05a4be602761,,
+p39,Don’t Just Warn — Act,7daa5cd89425ce3b86d016486f114406a93cadedf7b9facb8cdc05a4be602761,65ef130d5da5aa5f5bf444f946b60d45e6892d298f61f403829a8f78ce804139,https://www.youtube.com/embed/PiA2IqHzDA0
 p40,Who Gets to Sleep? Cooler Homes for Hong Kong’s Hotter Nights,ac0929efb693a3c3e881b7b41c6bd978e67876b09f4444ad1de1e1ad14f204cf,03a37a20a33cd562879e4aa6552adaca0c45e304a7361c3e9f64dc27865e47f8,https://www.youtube.com/embed/Tu2IsGi-_Nc
 p41,Saving the Colors of the Sea,7d3f238d256741ac6a29a387dfa25624fe2ed46900957d7f18964bdc566a7124,94fc20b4f2a42d370ecae623eeffdd10cfbbb090e15da8d880a009799912cbfe,e834ee2a48b9f109b4dcf646beb7528e9b0c7f40ad1b110ea4239781b765d635
 p42,Ocean Needs Both,35a7430ec23836640a5a714bba49a2dc9a7eb9776c86ab8468b32aedc71b21dc,32dd39c7403fdb8c6b43db13b816be1e42e9c4653c6e06df3c5f57e843e3eaaa,https://www.youtube.com/embed/PINQLUXvKIc
-p43,"More Emissions, More Rain. Go Electric.",https://i.ibb.co/Q7dwmsnY/Transport-produces-nearly-1-in-4-energy-related-CO-emissions-worldwide.png,,https://www.youtube.com/embed/WB_NxCMg1Qg
+p43,"More Emissions, More Rain. Go Electric.",https://i.ibb.co/Q7dwmsnY/Transport-produces-nearly-1-in-4-energy-related-CO-emissions-worldwide.png,4d4c29a1691b035425095363943db7c70f703b0442fc404614eada787630b7d4,https://www.youtube.com/embed/WB_NxCMg1Qg
 p44,Climate Media Literacy Programme,c75b30366fba1cb348758c78824d332a2ed2e05ece2421d14207d50b98a49254,19193908d270b5dc20e6697d99a30d5836dbe133d2d316134a813484cf2f286f,https://drive.google.com/file/d/1XWJkRNY_ZUVwMJX1FqTwYlxZO3Jd1lEq/preview
 p45,The Ocean Has a Fever. Rebuild the Reef.,325ac7e2df5b512cca05043bcf48bfc6ae1664dce901cf62bcf18329fd163aa5,,https://drive.google.com/file/d/1n7yN18j0z46hHisZA3ZnD7XVFAa44A9K/preview
 p46,Build a Climate-Ready Hong Kong,,,https://www.youtube.com/embed/TkwRoh5ZOKc
+p47,Is Our Eco-Guilt a Corporate Distraction?,https://www.canva.com/design/DAHawALYkZQ/I77clbJH92yhiXIEBbw-WA/view?embed,6e3b61db61233f977827ec0e9fe4359d962410453bd58b092b8f565f3ef36462,https://www.youtube.com/embed/S6VbXE_Q3-o
+p48,The Greenest Building in Hong Kong Is Already Standing,https://drive.google.com/file/d/1_gXWby0TEnkzeId3F8e4JFKp9JGx-Oqw/preview,00257a19ef442b85a2b275996728933f2ba671626a2424e074f67f846fd20b06,https://www.youtube.com/embed/eAFLHaWYKiE
+p49,The Escape Plan,736a1d0f1fc10c18f8e2e53c64bd67351f6ab0a815c0f8d2d1fdc810a2127359,375ff629b3588e5f583d92b04bea7b7be5f9ebc62ce358ff235afcdeb5251a7c,https://www.youtube.com/embed/QN0EH_15Pbg
+p50,The Climate Barrier Check: From Willingness to Action,219b13f50c258a706007a680c880bc1b8e346860c48ccf3913b888d922c33f63,9b4d0d1134029e883c9078d778cc6c12b82200309dd4e0a571c1f870ad42997b,https://www.youtube.com/embed/QjgCzGGhaQM
+p51,Counting the Cost: Rethinking Hong Kong’s Climate Response for 2100,d75aaae6f762d4734edee4f991f02516a83e306605e20838b4a7adbf3fc4c744,6bfe7b01db4e16c89ef9055e157afe7732dc6ccd09377760aab190f4b4db0f71,https://www.youtube.com/embed/KDvyEmed-W0
+p52,The Receipt Is Lying,https://drive.google.com/file/d/1-VbIi4MLHhYfYnOcCF_uAS-ADUy2TXTB/preview,b26050133617f40b71684f87a2214f6ca8ab73311f88955fbf99609d312303fe,https://www.youtube.com/embed/PeTcOuWJ4g0
+p53,Give Water a Home,https://drive.google.com/file/d/1j1pojZytvowiSDmFbvdWxeq4xPB162qM/preview,3a024605ec405929cada09a644bcd0987f2dd8bad8acfce570956847871a2095,https://www.youtube.com/embed/G219RSvGSHQ
+p54,The Tableware Paradox: Breaking Hong Kong’s Single-Use Trap,https://i.ibb.co/G34RNrCB/Final-collage.png,d725cb0e871b63d785dde567a5442da5f29d4b5bfb3459e9ca6045cbe11bbd50,https://www.youtube.com/embed/1WGJCdIc0rE
+p55,Extreme Heat inside Subdivided Flats in Hong Kong,https://www.canva.com/design/DAHbXgTGxYM/Wh3XxfMSspzAtualaJq-ow/view?embed,5c2877e07e7805a7d0b1730a441dd2f3bae0750a505d8506ee4388414a9c1969,https://www.youtube.com/embed/MzC33cFwe1g
+p56,Cool the Concrete Cage,https://www.canva.com/design/DAHboD0b28c/FCUZ_t0Jx1SJK1cR2_bGuw/view?embed,e0afbdb88f3e55e4bd022f56d479a632ce2f2c2fad0c721dfdd849d77cbfe0de,https://www.youtube.com/embed/upLmZEa77-I
+p57,Conservation vs. Livelihoods,6785ae048c43d85e59ef8a50e6ddeec7bab03c3e041aef04b01d8787afe40d65,374b10d1f80997cd73bab66f93034abbb8a346e6f49628c2bd3104a20871a6a2,https://www.youtube.com/embed/wO1sM62ugqw
+p58,Where the Lost Line Goes: Reflection on Hong Kong’s Coastal Waters,https://i.ibb.co/cSkTnR6b/You-might-be-the-killer-1.png,64f8b7b09567fcf5bdf2c8951b9376710e0ff4672f6ed762e599c7ecd424c3fd,https://www.youtube.com/embed/VajZ9zGVkUY
+p59,Breathless at Midnight: The Architecture of a Lethal Oven,6e789155b3be6c0c060fa353f6aef8c9dc7592fb312b13151b581f49d97af23c,3a7b0a2f10e3f8a88d1c94158242455a9d906024b287df03e10d5e11d48ff086,https://www.youtube.com/embed/_dJeDWK0X3A
+p60,The Label That Lied: Why Hong Kong’s Anti-Greenwashing Law Waits to Be Told,07417bd79e31a80eba2e7c1f8d29265eb7c2942e7c64f0c9dc799c4a5eacdf8e,1e10c0f8dbd9663e92e6078e932b4089a6ebabe2c3ca85974ccd77e4dccb4bc9,https://www.youtube.com/embed/F9D2o8I4_iY
+p61,"Frozen Offices, Scorching Streets: Why Hong Kong’s Heat Policy Fails Outdoor Workers",ac9d085332962d270967af14ddb09056dbf9b74bb953dfe8bf9f64ff433efd0c,c69b5378541697e82988d91cad9ce0c005277a48c2ce5ee2b9ba7d4fb21643dd,https://www.youtube.com/embed/JVAFRALEU10
+p62,"Keep the Engine, Change the Fuel",f5c1858a915c114ec62f8712613176e474289ef8bbeaf10fa3b274760d859a7a,d483314df6be464de5e31cc3e7d34befe4d4be0f72ac57da7384578e14981524,
+p63,"Carbon, Ocean and Climate",https://www.canva.com/design/DAHcTBgri24/nReMCUkJ3qKQ_y9HWtTjgw/view?embed,2de47d971162eabf27dbbb7a3040fd12738e91c0ed0350d00c1ed8feeee4e5d2,https://www.youtube.com/embed/6YlxkiWLqzY
+p64,The Distance Problem,51ea2d9109211411e62fd72506f1e8e71f47165a859e43f45d840c003617fb41,a229b95c8b54ea98b9e4d128db36dcaa5cb3bd70f2b3f7615f32f57a6e0479f3,
+p65,Hong Kong Is a Heat Island,c8a978d23f87ba3e64e32df3bf20818a1d9b5b731f28ab36e52ecd63601a94af,89fabaae63b20f7f2cf5fe2a51479a91a41ff91a829e2be112f2ee71ae021960,
+p66,The Threshold That Keeps Every Home Fit to Sleep in,https://i.imgur.com/xdd5xXr.jpeg,ad2b7f9c029c97dabc6f41b2230f730eeaf5aad61274cad6a175c84e3f7858aa,https://www.youtube.com/embed/TZibJdq41w4
+p67,Can Smarter Urban Design Relieve the Suffocating Weight of Hong Kong’s Heat Islands?,https://i.ibb.co/q3FKdv9B/CCGL9065.png,40e6dcfc64f6c0d2bba85948314da7a771219d9ffda75161159fa64ae85ad666,https://www.youtube.com/embed/vH4NHNP2IuM
+p68,"Can Hong Kong Make Transport Sustainable by Changing Not Just Its Vehicles, but Also Its Electricity Sources?",https://drive.google.com/file/d/10WWgF0RwjpPOzqz1N8nFv5D7CfNYauYA/preview,d177114674d9ee9620d8492bd10af521197bbbab7746e5f03a8dedc1b126c43c,https://www.youtube.com/embed/76cjLPwRBXE
+p69,"Your T-Shirt Drank 2,700 Litres",4d9a51089b3b5f6910f19580853325215439c0cdcb502be36a3a418078f8ca0f,8f0982c00681b7bcda4ce48a64dce8841066bf18a79113d9767f9f58c367dbab,
+p70,Why Hong Kong’s Climate Future Lies in the Buildings We Already Have,227b5653c2795b0ae0d224b9026ef322dccab6c59a2ae5a0378159b39e4df298,c8dd0d4abb6a79ffdba1389e04b3a51e2128b91c6c6bfa0e54a8f7bfe1898a71,
+p71,Green Walls Against a Rising Harbour,389708335cc7fe4181d80f3504b19b6d95e3a9c3326ea111c750f78f252e74b5,917cb99561f3bc4ea64873adfa51cf8913345bc85be37a6bbeb16c55f6a97153,
+p72,Shade for All: A Heat-Resilient Hong Kong,https://i.ibb.co/SXH7HBH5/CCGL9065-Shade-for-All-A3-300dpi.jpg,0f625c3a7b5aeb957f222d5993bfc4fe5b2ed5d82ec63321a27209a68a7fd2f9,https://www.youtube.com/embed/WcjGwze_t_0
+p73,Give Food Waste Another Destination,351abbc8c6b8e12f5ab7d3c2695fc5d13704d141d0a2ec1887f4cdea7e0f14a8,36d98da552328940e91ba03e6920d5ebdeee00030406b14c6386dc3085c2f534,https://www.youtube.com/embed/khxeAVOm87o
+p74,Portfolio P74,8281a1d3b2f2cc5abd6d63ece1077b6828401453aec09909a67bff6e1a94cf6d,0e6dafffb4b131307e6ff2becedd5af2a51e617c6ea94607861f065a9ed8f475,https://www.youtube.com/embed/7lgwI1_qE8w
+p75,Cooling Hong Kong Without Cooking Our Neighbors,cc98f2d62937e2dde59b57988115d32e5ad4fdc4fe21881439fcad3e1cba5f85,9ec97713585b7e8925f83293ed9b3816dc2cb689ba17727743131f682af20e32,https://www.youtube.com/embed/q65o1x7_9tw
+p76,Making Food Waste Recycling Routine in Hong Kong,https://drive.google.com/file/d/1Zfad-rq1vGh2doY4-NvtYB7Wza7MP9m1/preview,bbaa4fa8273f80c161fd56d70a3010de0f56219e7c70edce820cc445a53aaaff,https://www.youtube.com/embed/CEI8gtZciD4
+p77,"Free Returns, Hidden Costs",https://www.canva.com/design/DAHcLzaEXIw/WJjj1U4S3T4jhJmg6sFRTA/view?embed,ec7d71efd837c54a1520377fb5b638d1c64af185be932437a62d8e97e68d0667,https://www.youtube.com/embed/_W6j8rucB18
+p78,"Cleaner Ferries, Cleaner Hong Kong",https://i.imgur.com/0Vn4toL.jpeg,42239db362e3446ce1d491d5e851e6e4d4aba67ccad022a4eb38d995c81727a4,https://www.youtube.com/embed/rg1DkNXDvME
+p79,From Flushing to Cooling: The Same Sea,8610e0c15ad26d94034a05722ed61c076a31c4ad2eeba7afcae4ad0e270580d6,0fbb0b873f5d7d3b2e6a7791ebf5d41bb7a95295d1c48f714a77536005b78aee,
+p80,Dreaming of a Second Home While This One Fades Away,f0610f6811f5f3f2f6ab2e7903b26094b9228672efb9260aeb7ee19d644a4a9c,4e036c7f01dab005d350b5f4740bdab0fac24cdd589e622202d98cddf4f7b986,https://www.youtube.com/embed/qA-xUfUXD-w
+p81,Save Punjab’s Water Without Sacrificing Its Farmers,a8eb9df2cc9c1c39c2d6cf0c265f0d01cfa96c40fbb734780e71ebb5f55dca36,497b71f352286f4ca2d7f86857fcdfe948649a513f0d0336ea9f3b1ff0c3a60e,https://www.youtube.com/embed/sAdfo53zn1M
+p82,Save Earth First: Balancing Space Exploration with Climate Action,da8fddb573a2a41f03f6ad2ce6babd64a44abea4d01b70b56e5d5181f34f2a17,a353addee9a4c1db7329f9ee6032967712d09eece19f12750616c93ef4eba30b,https://www.youtube.com/embed/0ahPICpO4Hk
+p83,"Before We Fund a Second Home, Save the One We Have",https://www.canva.com/design/DAHcTS-O_eE/fiTLEGi15kOQHeDTP-e_1Q/view?embed,a87afd27baa4fbedf49ae50258cb5f5e2d15d32851efb7f3485d5d991b3f5ecc,https://www.youtube.com/embed/7gpQZvRWUlo
+p84,"Cooler Homes, Safer Lives: Why Hong Kong Must Invest in Climate-Resilient Buildings?",https://i.imgur.com/4tDY5Wj.jpeg,0172a9327cf440be882f957bed6fbb5561919ea996a082dd18d13907a703d968,https://www.youtube.com/embed/_1YjlV__IDQ
+p85,Why One Lunch Tray Matters More Than You Think,c7670000961d754321cd88eebc2ff607bdcfdc39f0e2238dc72311370e712cb0,27d2496506e4bdc000136f1039379becf505b99bd68f0dca3920e144c40b7b46,https://www.youtube.com/embed/5Z-5MBmmaPg
+p86,Capping Emission,https://www.canva.com/design/DAHbcKXCBR4/whcdCJiVmuYM2J5HAoNgfg/view?embed,,
+p87,A Fair Price for Progress: Balancing Economic Growth and Environmental Responsibility,https://www.canva.com/design/DAHbrN_nEIg/lKhyJoCogj7O-0rw9G_bYw/view?embed,58eb31e0facdb2f6151a918ad044fc52c54b876c9bd74f902a6a366b7b4115d9,
+p88,"Freezing Malls, Boiling Flats",https://www.canva.com/design/DAHcSFh_uNw/UOOFzEwCsb2hLk4K9rPY1w/view?embed,bb349fd1da68d2d09844240c9f8753cb9a7d11f9a2479ac82ae3d039ff87bf14,https://www.youtube.com/embed/APBETPqLtEU
+p89,"Mend the Garment, Break the System",https://i.imgur.com/XL3qZ38.jpg,434868310551ccad33cc5d39a903572dfab92775a2aba6b7fe317cfe6b2f4b88,https://www.youtube.com/embed/coiXFbJRC3s
+p90,"Freezing Inside, Burning Outside",399e523ee21936e885155aa8ab30965d6a9dd2d7f5c71238fa214d92db1ede1f,c27f2692157d24b42061e179185d6395d73cf8d648aceb188be952f441341ac1,https://www.youtube.com/embed/voSiIyy_nx0
+p91,Fifty-Two Degrees,https://www.canva.com/design/DAHcStXIm2M/FOMhm0id1a0PTpoDZqU5aQ/view?embed,6a29038fa21c4b1ac166fc615e2740df48fefc1aff37e3868a78bedd592568d4,https://www.youtube.com/embed/sKbcAlQYKrs
+p92,Overcooling: Ending Hong Kong’s Indoor Winter Without Losing Cool Shelter,https://drive.google.com/file/d/1XzwbUlUwZvSRDD3rz6yIyd7x_A-s1QoJ/preview,96dd3efd65835cc3f2b3d984828a1fa89a73dd4612d4c6139f31286b197df4f6,https://www.youtube.com/embed/LCahnjLHgjk
+p93,When Global Negotiations Fail,https://drive.google.com/file/d/1qY_smRuid_fBaUuJZvHDwuy9xP4eGehQ/preview,c76e15a377e5837ed18c1b46410b28dd19b0a45304e18072610ad889c88ec63b,https://www.youtube.com/embed/51zq4OKXCsw
+p94,"Unchecked Mall Cooling, Heat Pushed to Old Streets",https://www.canva.com/design/DAHcTrqfCuc/byXXM5LpAlnLEGnYf2mQtQ/view?embed,43be6a59c071ce1fcafe17dab1e590d3ff55a524e82a4aaca9e248b8d8c2e50b,https://www.youtube.com/embed/4P83Of50fLM
+p95,Trading Tomorrow for Today: How Modern Warfare Wounds the Climate and How We Can Heal It,7555e23ed5f40de2ba8bcfec2cf700c0b471121865dd7eac2630fa2beb90674e,b25c5a7c6da6b7f3533cd7f8d45045b63685cb402725f8532119a98d5cddf0fb,
+p96,Re-Engineering Cities and Buildings: Why Green Retrofitting Is Our Last Defense against Climate Change,,a926bac1cd827b100a3afe0fb7fa31dc4bd40443f85b50404a160eec28b7a0f3,https://www.youtube.com/embed/fUxyLcfXJM0
+p97,Beyond the Donation Bin: Rethinking Hong Kong’s Fashion Future,https://i.imgur.com/xrckGNQ.jpeg,b7ff2ce5c6cc5a6f1c176cfed822e2e059576743a5f0ed2b037678c7d2aeec97,https://www.youtube.com/embed/scnNxUfo05Y
+p98,On a Choice-Preserving Pragmatic Approach,c57fab80d19cedc8cccb87cb57bb6466e420b1943aad5d3b6e93b606f08565a5,4deaf9c4a331564fc12ee3b776b9e39fb737490a7a3dfd7ab5a54db1bf3a91a2,https://www.youtube.com/embed/JNTANEcfRqM
+p99,The Rising Storm in Hong Kong,f39faa64e51504f7c480dcc2c175e1f77896bdb4a014596ed72ff2d5a7b61cee,d4b13be2ae64a451f933e298b603ecbfcf888717489a11653a1b1d4bb92e2356,
