@@ -4,7 +4,9 @@ Run the commands below from the repository root on `main`. The gallery reads [th
 
 The 25 November 2026 release covered the original LMS exports, `Additions`, `Additions2`, and the public Notion pages available at the time. It had 44 portfolios, 41 collages, 36 essays and 36 videos (source `67e3828`, Pages `602776e`). Read [portfolios.csv](portfolios.csv) for current coverage. Blank cells are pending. P21’s previous collage submission was a text outline. P43 had a collage and video and was awaiting an essay.
 
-A subsequent direct intake on 25 November added P45 (collage and Google Drive video) and P46 (YouTube video), bringing the gallery to 46 entries, 42 collages, 36 essays and 38 videos. The original private roster crosswalk was unavailable in this checkout, so these submissions were published as separate anonymous entries at the maintainer’s request. The maintainer subsequently confirmed that the Drive video belongs with P45’s collage. Attribution is retained locally in the ignored `.exhibition-imports/fall-2026-direct-submission-map.csv` and `.exhibition-imports/intake-2026-11-25/` records. Reconcile their earlier portfolio assignments against the original crosswalk before merging either with an existing entry. These were direct submissions, so no LMS receipts were added.
+The 25 November direct intake temporarily assigned P45 to a collage and Drive video, and P46 to a YouTube video. The 30 November reconciliation confirmed that P45 belongs to P41 and P46 belongs to P34. P41 has the collage, essay and LMS video. P34 has the collage and the YouTube video. P45 and P46 are retired. Keep the other gallery IDs stable and allocate new IDs above the highest existing number. The private evidence is in `.exhibition-imports/fall-2026-direct-submission-map.csv`.
+
+The reconciled 30 November gallery contains 111 distinct students from the 115-person W11 roster, with 107 collages, 107 essays and 95 videos. The private Portfolio Status workbook lists the four roster members without a matched exhibition submission. Use the roster, gallery IDs and cumulative ledgers together for future intakes.
 
 ## Match the student once
 
