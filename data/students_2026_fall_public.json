@@ -1,5 +1,5 @@
 {
-  "count": 113,
+  "count": 111,
   "portfolios": [
     {
       "id": "p01",
@@ -603,8 +603,8 @@
         "url": "data/2026_fall/anon/p34/collage.jpg"
       },
       "video": {
-        "kind": "none",
-        "url": null
+        "url": "https://www.youtube.com/embed/TkwRoh5ZOKc",
+        "kind": "youtube"
       },
       "essay": {
         "available": false,
@@ -789,40 +789,6 @@
       "video": {
         "url": "https://drive.google.com/file/d/1XWJkRNY_ZUVwMJX1FqTwYlxZO3Jd1lEq/preview",
         "kind": "drive"
-      }
-    },
-    {
-      "id": "p45",
-      "title": "The Ocean Has a Fever. Rebuild the Reef.",
-      "thumb": "data/2026_fall/thumbs/p45.jpg",
-      "collage": {
-        "url": "data/2026_fall/anon/p45/collage.jpg",
-        "kind": "local_image"
-      },
-      "video": {
-        "url": "https://drive.google.com/file/d/1n7yN18j0z46hHisZA3ZnD7XVFAa44A9K/preview",
-        "kind": "drive"
-      },
-      "essay": {
-        "available": false,
-        "url": null
-      }
-    },
-    {
-      "id": "p46",
-      "title": "Build a Climate-Ready Hong Kong",
-      "thumb": null,
-      "collage": {
-        "url": null,
-        "kind": "none"
-      },
-      "video": {
-        "url": "https://www.youtube.com/embed/TkwRoh5ZOKc",
-        "kind": "youtube"
-      },
-      "essay": {
-        "available": false,
-        "url": null
       }
     },
     {
