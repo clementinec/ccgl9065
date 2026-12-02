@@ -195,10 +195,18 @@
     essayDialog.querySelector("h2").textContent = portfolio.title || "Reflective essay";
     const body = essayDialog.querySelector("[data-essay-text]");
     body.replaceChildren();
-    for (const paragraph of portfolio.essay.text.split(/\n\s*\n/)) {
+    const paragraphs = portfolio.essay.text.split(/\n\s*\n/);
+    const illustration = portfolio.essay.illustration;
+    for (const [index, paragraph] of paragraphs.entries()) {
       const node = document.createElement(paragraph.trim() === "References" ? "h3" : "p");
       node.textContent = paragraph;
       body.appendChild(node);
+      if (illustration?.afterParagraph === index + 1) {
+        const image = document.createElement("img");
+        image.src = illustration.src;
+        image.alt = illustration.alt;
+        body.appendChild(image);
+      }
     }
     previousOverflow = document.body.style.overflow;
     document.body.style.overflow = "hidden";
