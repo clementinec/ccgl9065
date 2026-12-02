@@ -27,7 +27,7 @@ format:
     <div class="ex2026__stats">
       <div class="ex2026__stat"><strong>111</strong>Portfolios</div>
       <div class="ex2026__stat"><strong>107</strong>Collages</div>
-      <div class="ex2026__stat"><strong>95</strong>Video Essays</div>
+      <div class="ex2026__stat"><strong>97</strong>Video Essays</div>
       <div class="ex2026__stat"><strong>107</strong>Reflections</div>
     </div>
   </section>
