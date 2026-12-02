@@ -694,5 +694,6 @@ button.ex2026__essay-link { cursor: pointer; }
   cursor: pointer;
 }
 .ex2026__essay-body { padding: clamp(1.25rem, 4vw, 3rem); }
+.ex2026__essay-body img { display: block; max-width: 100%; height: auto; }
 .ex2026__essay-body h2 { font-family: var(--ex-serif); line-height: 1.2; margin-top: 0; }
 .ex2026__essay-body p { font-family: var(--ex-serif); font-size: 1.125rem; line-height: 1.8; overflow-wrap: anywhere; white-space: pre-line; }
